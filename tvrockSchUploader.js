@@ -19,8 +19,8 @@ var _devColors = [
 	'#777777'
 ];
 
-var _userAgent = 'tvrockSchUploader/1.2.2';
-var _uploadUrl = 'http://cal.syoboi.jp/sch_upload';
+var _userAgent = 'tvrockSchUploader/1.2.3';
+var _uploadUrl = 'https://cal.syoboi.jp/sch_upload';
  
 main(WScript.Arguments);
 
